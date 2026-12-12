@@ -1,7 +1,7 @@
-## 📊 Daily Investment Report - December 11, 2026
+## 📊 Daily Investment Report - December 12, 2026
 
 | Asset | Quantity | Buy Price | Current Price | Gain/Loss | % Change |
 |-------|----------|-----------|----------------|------------|----------|
-| Gold | 1 | 220000 PKR | 33214.48 PKR | -186785.52 PKR | -84.9% |
-| USD | 1000 | 280 PKR | 277.58 PKR | -2420.9 PKR | -0.86% |
-| EUR | 500 | 305 PKR | 298.84 PKR | -3079.05 PKR | -2.02% |
+| Gold | 1 | 220000 PKR | 33233.1 PKR | -186766.9 PKR | -84.89% |
+| USD | 1000 | 280 PKR | 277.06 PKR | -2939.4 PKR | -1.05% |
+| EUR | 500 | 305 PKR | 298.77 PKR | -3114.6 PKR | -2.04% |
